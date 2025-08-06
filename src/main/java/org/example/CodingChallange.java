@@ -26,7 +26,7 @@ public class CodingChallange {
 
         boolean max = false;
         boolean tshirt = true;
-        boolean pant = true;
+        boolean pants = true;
 
 
         if(max)
@@ -35,7 +35,7 @@ public class CodingChallange {
            if (tshirt)
            {
                System.out.println("He buy the tshirt");
-               if (pant)
+               if (pants)
                {
                    System.out.println("He buy the pant");
                }
