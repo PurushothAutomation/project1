@@ -36,6 +36,7 @@ public class CodingChallange {
            {
                System.out.println("He buy the tshirt");
                if (pants)
+//               test
                {
                    System.out.println("He buy the pant");
                }
